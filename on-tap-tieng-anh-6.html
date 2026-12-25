@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ôn tập Tiếng Anh 6 – Cuối kỳ I</title>
+<meta name="claude:search" content="Web ôn tập Tiếng Anh lớp 6 cuối kỳ I gồm trắc nghiệm, True/False, chia từ, sắp xếp và viết lại câu. Chấm ngay, có giải thích tiếng Việt, làm lại câu sai, dùng tốt trên điện thoại.">
+<style>
+:root{--bg:#fbfaf8;--card:#fff;--ink:#1f1b1b;--mut:#6b6262;--line:#e2dcda;--red:#b3202a;--ok:#17703a;--okbg:#e5f4ea;--nobg:#fbe8e8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141112;--card:#1f1a1b;--ink:#f3eded;--mut:#b0a4a5;--line:#3b3133;--red:#ff6b72;--ok:#6fd395;--okbg:#16301f;--nobg:#3a191c;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#141112;--card:#1f1a1b;--ink:#f3eded;--mut:#b0a4a5;--line:#3b3133;--red:#ff6b72;--ok:#6fd395;--okbg:#16301f;--nobg:#3a191c;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 120px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:3px solid var(--red);padding:8px 14px;z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.wrap{max-width:640px;margin:auto}
+h1{font-size:1.1rem;margin:0}
+#score{color:var(--mut);font-size:.9rem}
+nav{display:flex;gap:6px;overflow-x:auto;padding-top:6px}
+button,input{font:inherit;color:var(--ink);border:1.5px solid var(--line);background:var(--card);border-radius:8px;padding:9px 12px}
+button{cursor:pointer}
+nav button{flex:none;font-size:.9rem;padding:6px 11px}
+nav button.on,.main{background:var(--red);border-color:var(--red);color:var(--card)}
+main{padding:14px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px;margin-bottom:12px}
+.q p{margin:0 0 9px;white-space:pre-line}
+.opt{display:block;width:100%;text-align:left;margin-top:7px}
+.q input{width:100%;margin-bottom:8px}
+button.r{background:var(--okbg);border-color:var(--ok)}
+button.w{background:var(--nobg);border-color:var(--red)}
+.fb{margin-top:10px;padding:10px;border-radius:8px}
+.fb.r{background:var(--okbg)}.fb.w{background:var(--nobg)}
+.box{border-left:4px solid var(--red);padding:4px 12px;margin:0 0 14px;white-space:pre-line}
+.end{display:flex;gap:8px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>Tiếng Anh 6: ôn cuối kỳ I</h1><div id="score"></div><nav id="nav"></nav></div></header>
+<main class="wrap"><div id="list"></div><div class="end"><button id="redo">Làm lại câu sai</button><button id="reset">Làm lại phần này</button></div></main>
+<script>
+const P=[
+['Câu 5–14','',[
+[5,'Từ nào có phần gạch chân đọc khác?',['p<u>ar</u>k','<u>ar</u>t','l<u>u</u>nch','f<u>ar</u>m'],2,'park, art, farm đọc âm /ɑː/ (a dài). lunch đọc /ʌ/ (gần giống “ă”).'],
+[6,'Từ nào có đuôi -s đọc khác?',['dog<u>s</u>','book<u>s</u>','hat<u>s</u>','map<u>s</u>'],0,'dogs đọc /z/. Sau k, t, p thì -s đọc /s/.'],
+[7,'Từ nào có trọng âm khác?',['market','between','garden','island'],1,'be-TWEEN nhấn âm 2. Ba từ còn lại nhấn âm 1.'],
+[8,'Từ nào có trọng âm khác?',['family','holiday','wonderful','computer'],3,'com-PU-ter nhấn âm 2. Ba từ còn lại nhấn âm 1.'],
+[9,'Linh: What is Tom doing at the moment?\nBen: He ___ a football match on TV.',['is watching','watches','watched','watch'],0,'at the moment (ngay lúc này) → hiện tại tiếp diễn: am/is/are + V-ing.'],
+[10,'Sam: Is there any milk left?\nKate: Yes, but only ___.',['a few','many','a little','much'],2,'milk không đếm được → a little (một ít). a few dùng cho danh từ đếm được.'],
+[11,'Yes, it’s ___ than life in the countryside.',['more noisy','noisyer','most noisy','noisier'],3,'So sánh hơn: noisy → đổi y thành i, thêm -er → noisier than.'],
+[12,'Can I take pictures in the museum?\nNo, you ___. Read the sign.',['must','mustn’t','have to','need to'],1,'mustn’t = không được phép.'],
+[13,'It’s ___ the school and the post office.',['in','on','between','behind'],2,'between A and B = ở giữa A và B.'],
+[14,'Let’s go to Phu Quoc next summer!',['You’re welcome.','I’m sorry.','Yes, it is.','Great idea!'],3,'Đáp lại lời rủ Let’s…: Great idea! (Ý hay đó!)']]],
+['Câu 15–22','Câu 17–22:\nTet is a big (17) ___ in my hometown. A week before Tet, my mother and I (18) ___ the house with yellow apricot flowers, and my father makes banh chung with my uncle. All the children are very happy to get (19) ___ money. My family (20) ___ visits my grandparents in the countryside. We never say bad words (21) ___ we want to have good luck all year. Many people come to the town square (22) ___ the last night of the year to watch fireworks.',[
+[15,'🚭 Biển báo này nghĩa là gì?',['You can smoke here.','You must smoke here.','You should smoke here.','You mustn’t smoke here.'],3,'Biển cấm hút thuốc → mustn’t (không được).'],
+[16,'LANTERN FESTIVAL NOTICE\nThe festival is on 20th September at 7 p.m.\nChildren must come with their parents.\nPlease bring your own lantern.\n\nThông báo cho biết điều gì?',['The festival is on 10th September.','Children must come with their parents.','Children needn’t bring lanterns.','The festival starts at 7 a.m.'],1,'Đúng như câu trong thông báo: trẻ em phải đi cùng bố mẹ.'],
+[17,'Chỗ trống (17)',['festive','festival','festivals','festively'],1,'a big + danh từ số ít → festival (lễ hội).'],
+[18,'Chỗ trống (18)',['decorates','decorating','decorate','decoration'],2,'my mother and I = we → động từ giữ nguyên: decorate.'],
+[19,'Chỗ trống (19)',['lucky','luck','luckily','lucks'],0,'lucky money = tiền lì xì.'],
+[20,'Chỗ trống (20)',['usual','use','used','usually'],3,'usually (thường) đứng trước động từ thường.'],
+[21,'Chỗ trống (21)',['but','so','because','or'],2,'because = bởi vì, dùng để nói lý do.'],
+[22,'Chỗ trống (22)',['in','on','at','of'],1,'on + một ngày/đêm cụ thể: on the last night.']]],
+['Câu 23–28','Phong Nha Cave is a famous natural wonder in Viet Nam. It is in Quang Binh Province, about 500 kilometres from Ha Noi. The cave is very long and has a river inside. Visitors take a small boat to see the beautiful rocks. Some rocks look like animals, and other rocks look like flowers. Every year, thousands of tourists come here. They take photos and learn about the cave. Visitors mustn’t touch the rocks because they are old and easy to break. People should help keep the cave clean.',[
+[23,'Phong Nha Cave is in Quang Tri Province.',['True','False'],1,'Bài viết: Quang Binh Province.'],
+[24,'Visitors take a boat to see the rocks inside the cave.',['True','False'],0,'Bài viết: Visitors take a small boat to see the beautiful rocks.'],
+[25,'Visitors mustn’t touch the rocks in the cave.',['True','False'],0,'Bài viết: Visitors mustn’t touch the rocks.'],
+[26,'The cave is only about 50 kilometres from Ha Noi.',['True','False'],1,'Khoảng 500 km, không phải 50 km.'],
+[27,'What is the main idea of the passage?',['A famous natural wonder in Viet Nam.','How to travel by boat.','The weather in Viet Nam.','A busy city in Viet Nam.'],0,'Cả bài nói về động Phong Nha, một kỳ quan thiên nhiên.'],
+[28,'Which thing is NOT mentioned?',['Rocks','A river','Hotels','Boats'],2,'Bài không nhắc đến khách sạn.']]],
+['Câu 29–34','Viết dạng đúng của từ trong ngoặc.',[
+[29,'My brother is a good ___ in the kitchen. (help)',['helper'],0,'a good + danh từ chỉ người: help + er = helper.'],
+[30,'Students can ___ their own lanterns from coloured paper. (creative)',['create'],0,'Sau can là động từ nguyên mẫu: create (tạo ra).'],
+[31,'My grandmother is very gentle and ___. (care)',['caring'],0,'and nối hai tính từ: gentle and caring (chu đáo).'],
+[32,'We must stop river ___ to protect our health. (pollute)',['pollution'],0,'river pollution = ô nhiễm sông (danh từ: pollute → pollution, 2 chữ l).'],
+[33,'Banh chung is ___ eaten at Tet in Viet Nam. (traditional)',['traditionally'],0,'Trạng từ bổ nghĩa cho eaten: traditional + ly.'],
+[34,'The village is quiet and ___. (peace)',['peaceful'],0,'Tính từ: peace + ful = peaceful (yên bình).']]],
+['Câu 35–40','Viết cả câu. Không cần dấu chấm, viết hoa hay thường đều được.',[
+[35,'Sắp xếp: our grandparents / We / at Tet. / visit / should',['We should visit our grandparents at Tet.'],0,'S + should + V: nên làm gì.'],
+[36,'Sắp xếp: please? / show me / the bus station, / Could you / how to get to',['Could you show me how to get to the bus station, please?'],0,'Hỏi đường lịch sự: Could you show me how to get to…, please?'],
+[37,'This notebook belongs to Lan.\n→ It is ___',['It is Lan’s notebook.','It’s Lan’s notebook.'],0,'belongs to Lan (thuộc về Lan) = Lan’s (của Lan).'],
+[38,'Minh has long, black hair.\n→ Minh’s hair is ___',['Minh’s hair is long and black.'],0,'Hair is + tính từ and tính từ.'],
+[39,'My village is smaller than Da Nang.\n→ Da Nang is ___',['Da Nang is bigger than my village.','Da Nang is larger than my village.'],0,'Đổi chủ ngữ thì đổi tính từ ngược lại: smaller ↔ bigger.'],
+[40,'Please don’t pick the flowers in the park.\n→ You mustn’t ___',['You mustn’t pick the flowers in the park.','You must not pick the flowers in the park.'],0,'Don’t + V = You mustn’t + V.']]]
+];
+let cur=0,done={};
+try{done=JSON.parse(localStorage.getItem('ta6'))||{}}catch(e){}
+const $=id=>document.getElementById(id);
+const norm=s=>s.toLowerCase().replace(/[‘’`´]/g,"'").replace(/[.,?!]/g,' ').replace(/\s+/g,' ').trim();
+function isOk(q,v){
+  if(q[0]<29)return v===q[3];
+  const t=norm(String(v));
+  return q[2].some(a=>{
+    const x=norm(a);
+    const head=norm((q[1].split('→')[1]||'').replace('___',''));
+    return t===x||(head&&head+' '+t===x);
+  });
+}
+function save(){try{localStorage.setItem('ta6',JSON.stringify(done))}catch(e){}}
+function render(){
+  $('nav').innerHTML=P.map((p,i)=>`<button class="${i==cur?'on':''}" data-p="${i}">${p[0]}</button>`).join('');
+  const all=P.flatMap(p=>p[2]),ans=all.filter(q=>q[0] in done);
+  $('score').textContent=`Đã làm ${ans.length}/${all.length} câu, đúng ${ans.filter(q=>isOk(q,done[q[0]])).length}`;
+  const p=P[cur];
+  $('list').innerHTML=(p[1]?`<div class="box">${p[1]}</div>`:'')+p[2].map(q=>{
+    const [n,t,o,a,why]=q,has=n in done,ok=has&&isOk(q,done[n]);
+    const body=n<29
+      ?o.map((x,i)=>`<button class="opt ${has?(i==a?'r':done[n]===i?'w':''):''}" data-n="${n}" data-i="${i}">${o.length>2?'ABCD'[i]+'. ':''}${x}</button>`).join('')
+      :`<input id="in${n}" aria-label="Trả lời câu ${n}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Nhập câu trả lời"><button class="main" data-check="${n}">Kiểm tra</button>`;
+    const fb=has?`<div class="fb ${ok?'r':'w'}"><b>${ok?'Đúng rồi!':'Chưa đúng.'}</b> ${ok?'':'Đáp án: '+(n<29?o[a]:o[0])+'. '}<br>${why}</div>`:'';
+    return `<div class="q"><p><b>Câu ${n}.</b> ${t}</p>${body}${fb}</div>`;
+  }).join('');
+  p[2].forEach(q=>{if(q[0]>=29&&q[0] in done)$('in'+q[0]).value=done[q[0]]});
+}
+function rerender(){
+  const drafts=[...document.querySelectorAll('input')].map(e=>[e.id,e.value]);
+  render();
+  drafts.forEach(([id,v])=>{if($(id))$(id).value=v});
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const d=b.dataset;
+  if(d.p){cur=+d.p;render();scrollTo(0,0);return}
+  if(d.i){if(d.n in done)return;done[d.n]=+d.i}
+  else if(d.check){const v=$('in'+d.check).value.trim();if(!v)return;done[d.check]=v}
+  else if(b.id==='redo'){P[cur][2].forEach(q=>{if(q[0] in done&&!isOk(q,done[q[0]]))delete done[q[0]]})}
+  else if(b.id==='reset'){P[cur][2].forEach(q=>delete done[q[0]])}
+  save();rerender();
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&e.target.tagName==='INPUT')e.target.nextElementSibling.click();
+});
+render();
+</script>
+</body>
+</html>
